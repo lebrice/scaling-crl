@@ -1,12 +1,11 @@
 import jax
-import flax
 import functools
 import jax.numpy as jnp
-
+from flax.struct import dataclass
 from jax import flatten_util
 from brax.training.types import PRNGKey
 
-@flax.struct.dataclass
+@dataclass
 class ReplayBufferState:
   """Contains data related to a replay buffer."""
 
